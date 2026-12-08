@@ -19,13 +19,10 @@
   "homepage": "https://github.com/Chickenbreadlp/webnote_srv#readme",
   "dependencies": {
     "better-sqlite3": "^13.0.3",
-    "ws": "^8.22.1"
-  },
-  "optionalDependencies": {
-    "bufferutil": "^4.0.9"
+    "ws": "^8.23.1"
   },
   "allowScripts": {
     "better-sqlite3@13.0.3": true,
-	"bufferutil@4.0.9": true
+    "bufferutil@4.0.9": true
   }
 }
